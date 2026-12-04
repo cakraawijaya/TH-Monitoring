@@ -199,7 +199,7 @@ Real-time environmental monitoring dashboard — tracks temperature and humidity
 
 <br><br>
 
-## Node-RED Configuration
+## Node-RED Setup
 1. Open ``` Command Prompt (CMD) ```, then enter the following command to install Node-RED :
 
    <table><tr><td width="810">
