@@ -294,11 +294,11 @@ Real-time environmental monitoring dashboard — tracks temperature and humidity
 <th width="840" colspan="2">Node-RED Authentication</th>
 </tr>
 <tr>
-<td width="420" align="center"><img src="Assets/Documentation/Experiment/NodeRED Admin/Config-1.jpg" alt="config-1"></td>
-<td width="420" align="center"><img src="Assets/Documentation/Experiment/NodeRED Admin/Config-2.jpg" alt="config-2"></td>
+<td width="420" align="center"><img src="Assets/Documentation/Experiment/Node-RED Admin/Config-1.jpg" alt="config-1"></td>
+<td width="420" align="center"><img src="Assets/Documentation/Experiment/Node-RED Admin/Config-2.jpg" alt="config-2"></td>
 </tr>
 <tr>
-<td width="840" colspan="2" align="center"><img src="Assets/Documentation/Experiment/NodeRED Admin/Login.jpg" alt="login"></td>
+<td width="840" colspan="2" align="center"><img src="Assets/Documentation/Experiment/Node-RED Admin/Login.jpg" alt="login"></td>
 </tr>
 </table>
 <table>
@@ -306,7 +306,7 @@ Real-time environmental monitoring dashboard — tracks temperature and humidity
 <th width="840">Node-RED Dashboard</th>
 </tr>
 <tr>
-<td align="center"><img src="Assets/Documentation/Experiment/NodeRED Dashboard.jpg" alt="dashboard"></td>
+<td align="center"><img src="Assets/Documentation/Experiment/Node-RED Dashboard.jpg" alt="dashboard"></td>
 </tr>
 </table>
 
